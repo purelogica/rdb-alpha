@@ -118,3 +118,6 @@ history
 ls --color=auto
 clear
 mkdir website
+cd website
+cd ..
+ls --color=auto
