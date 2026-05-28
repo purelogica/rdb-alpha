@@ -112,3 +112,7 @@ cd ../..
 cd has
 cd ..
 cd ../..
+grep -r "are"
+grep -r "again"
+history
+ls --color=auto
