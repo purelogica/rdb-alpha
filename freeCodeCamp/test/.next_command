@@ -116,3 +116,4 @@ grep -r "are"
 grep -r "again"
 history
 ls --color=auto
+clear
