@@ -121,3 +121,4 @@ mkdir website
 cd website
 cd ..
 ls --color=auto
+cd website
